@@ -1,0 +1,87 @@
+{
+  "network": "bscTestnet",
+  "chainId": 97,
+  "address": "0x140606e903a3c0c6d9bd2dcc4e7bf73ec8a5960d",
+  "txHash": "0xecdf00f58c0fe9753d9206ffb5a6a1b74240ef4cbc99c14a6b69579654bff227",
+  "deployedAt": "2026-12-16T13:53:00.680Z",
+  "rehearsal": {
+    "completedAt": "2026-12-16T13:58:38.932Z",
+    "mandateId": 0,
+    "policy": {
+      "budget": "500",
+      "perTxCap": "100",
+      "categoryCaps": [
+        "200",
+        "200",
+        "100",
+        "0"
+      ],
+      "unit": "cUSDC (6-decimal base units on-chain)"
+    },
+    "steps": {
+      "mint": {
+        "hash": "0x27d9d4be2dd9b23fcee38800b50a4a478251ff556d0719597fb7e3b660e18cc5",
+        "gasUsed": "52575",
+        "blockNumber": "148822265",
+        "role": "owner"
+      },
+      "approve": {
+        "hash": "0x5ef2839d2e52e750820bf5cf6df5857d44ddbaeb813116c56f1a975ac3345425",
+        "gasUsed": "46892",
+        "blockNumber": "148822275",
+        "role": "owner"
+      },
+      "wrap": {
+        "hash": "0x67baefa2b43f2e2bb465a2863d727bbbf250947233b6edeeaa10c57e5a696405",
+        "gasUsed": "374961",
+        "blockNumber": "148822285",
+        "role": "owner"
+      },
+      "createMandate": {
+        "hash": "0x3b3059e2104f05c0980e243d280a6bea9a3f67ffa24840f2fc41b85da597c0b9",
+        "gasUsed": "1003811",
+        "blockNumber": "148822685",
+        "role": "owner"
+      },
+      "allowlistMerchant": {
+        "hash": "0x31503e8efaf5274810b46d9c7e1ef51043c5e1b3cd5fb86cd2a7bf88e30551b4",
+        "gasUsed": "49085",
+        "blockNumber": "148822694",
+        "role": "owner"
+      },
+      "fundPool": {
+        "hash": "0xad8f9e259b80234f506870f5ecc4a95e229a21a3e59a6558414f2e97f4136b2f",
+        "gasUsed": "581902",
+        "blockNumber": "148822736",
+        "role": "owner"
+      },
+      "payWithinPolicy": {
+        "hash": "0xb9676a66922ffc34b7221bc8bba9af85ae87e3349806a0a6400087ab5ea6bf41",
+        "gasUsed": "1733915",
+        "blockNumber": "148822772",
+        "role": "agent"
+      },
+      "payOverCap": {
+        "hash": "0x30f5c0a85c03463415ae44a185c3a4d07f10486d1aa48fcd4eb9b6af80e06d0b",
+        "gasUsed": "1657214",
+        "blockNumber": "148822816",
+        "role": "agent"
+      }
+    },
+    "decrypted": {
+      "remaining": "460",
+      "category0Remaining": "160",
+      "receiptWithinPolicy": true,
+      "receiptOverCap": false,
+      "merchantBalance": "40",
+      "ownerCusdcBalance": "500",
+      "unit": "cUSDC"
+    },
+    "gasPriceGwei": 0.1,
+    "gasTotals": {
+      "owner": "2109226",
+      "agent": "3391129",
+      "merchant": "0"
+    }
+  }
+}
