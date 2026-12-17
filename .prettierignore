@@ -23,3 +23,9 @@ coverage.json
 package-lock.json
 pnpm-lock.yaml
 yarn.lock
+
+# Blind Mandate additions: generated artifact, frontend app, submission drafts, records
+frontend
+submission
+deployment.json
+DESIGN.md
