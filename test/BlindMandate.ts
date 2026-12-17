@@ -121,8 +121,8 @@ void describe('BlindMandate', async function () {
     const { mandate, mandateId } = await setup();
 
     const [mOwner, mAgent, , , active, paused] = await mandate.read.mandateInfo([mandateId]);
-    assert.equal(mOwner.toLowerCase(), owner.account.address.toLowerCase());
-    assert.equal(mAgent.toLowerCase(), agent.account.address.toLowerCase());
+    assert.equal((mOwner as string).toLowerCase(), owner.account.address.toLowerCase());
+    assert.equal((mAgent as string).toLowerCase(), agent.account.address.toLowerCase());
     assert.equal(active, true);
     assert.equal(paused, false);
     assert.equal(await remaining(mandate, mandateId), 500n);
@@ -206,9 +206,7 @@ void describe('BlindMandate', async function () {
   void it('reverts when the caller is not the agent', async function () {
     const { mandate, mandateId } = await setup();
 
-    await assert.rejects(
-      requestPayment(mandate, mandateId, 10, 0, merchant.account.address, stranger),
-    );
+    await assert.rejects(requestPayment(mandate, mandateId, 10, 0, merchant.account.address, stranger));
     await assert.rejects(requestPayment(mandate, mandateId, 10, 0, merchant.account.address, owner));
   });
 
