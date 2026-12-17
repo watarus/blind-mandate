@@ -30,10 +30,10 @@ interface IConfidentialToken {
 /// decrypt what it received, and the agent only learns success/failure via
 /// the receipt handle it is granted ACL on.
 ///
-/// NOTE: Season 6 MVP contract. Compiles and passes local Hardhat tests
-/// against a mock ERC-7984 token (see DESIGN.md, "Scaffold status"); not yet
-/// deployed to BSC testnet. Category is an encrypted index into a fixed set
-/// of 4 category caps.
+/// NOTE: Season 6 MVP contract. Deployed to BSC testnet at
+/// 0x140606e903a3c0c6d9bd2dcc4e7bf73ec8a5960d and rehearsed end to end
+/// against the official cUSDCMock (see README.md and deployment.json).
+/// Category is an encrypted index into a fixed set of 4 category caps.
 contract BlindMandate is ZamaBscConfig {
     uint256 public constant CATEGORY_COUNT = 4;
 
